@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "source": "MOEX ISS",
+  "instrument": "CNYRUB_TOM",
+  "base": "CNY",
+  "quote": "RUB",
+  "rate": 12.43,
+  "priceType": "LAST",
+  "sourceDate": "2026-12-30",
+  "sourceTime": "18:59:57",
+  "sourceTimezone": "Europe/Moscow",
+  "sourceTimestamp": "2026-12-30 23:50:01",
+  "fetchedAt": "2027-01-02T13:01:15.827Z"
+}
